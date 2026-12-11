@@ -32,7 +32,7 @@ I'm fascinated by transport infrastructure, especially railways, and how well-de
 
 ## Personal
 
-I'm a proud member of the LGBT+ community. I live with my husband Liam and our adopted children in rural Northern Ireland. I recently became a governor at our local [integrated school](https://nicie.org/what-is-integrated-education/). These experiences shape my perspective on creating inclusive, supportive environments, whether that's in technology teams or the broader communities we serve.
+I'm a proud member of the LGBT+ community. I live with my husband Liam and our adopted children in rural Northern Ireland. These experiences shape my perspective on creating inclusive, supportive environments, whether that's in technology teams or the broader communities we serve.
 
 Country life has been an adaptation for me. I grew up in Liverpool and spent most of my adult life in Manchester. So I feel fortunate now to get the best of both worlds, travelling to Manchester for a few days every fortnight to check in with colleagues. It also allows me to keep in touch with my family and my urban family.
 
